@@ -13,7 +13,7 @@ You can use it to explore existing .FIT files and to validate your implementatio
 
 ## A Minimal Example
 
-This is a minimal activity valid .FIT file that can be successfully uploaded to Garmin Connect.
+This is a minimal example that is able to pass the validation.
 It has one Record with Power and Timestamp fields
 
 _The FIT file contains:_
@@ -101,3 +101,16 @@ _The FIT file contains:_
 
 ```[80,65]```
 
+### Garmin Connect valid .FIT file
+
+Now to be able to upload to Garmin Connect, the file must have a couple more message fields along with their definition messages. Those are:
+
+- Event message field
+- Lap message field
+- Session message field
+- Activity message field
+
+If those are not present the file won't validate and the upload will be rejected.
+
+
+... to be continued ...
