@@ -32,6 +32,11 @@ let message = [164,9,78, 5, 25,16,15,103,73,18,96,51, 143],
 
 ## What comes over FEC2?
 
+By spec we should have:
+- Data page 16 at 2Hz,
+- Data page 25 at 0.8Hz (and minimum once every 5 messages).
+- Data page 80 and 81 every 132 messages
+
 Recorded a 60s session and this is a list with the unique messages that came over.
 
 ```
@@ -44,8 +49,7 @@ let messages = [
     [164,9,78,5,249,0,0,0,218,178,4,0,115],  // Data Pages 240-255: are Manufacturer specific data
 ];
 ```
-Most of the session consists of the two Data Pages 25 and 16 repeating as a pair. What we need is the messages with Data Page 25.
-
+Most of the session consists of the two Data Pages 25 and 16 repeating as a pair. What we need is the messages with Data Page 25. They contain the power readings. Page 16 has speed and distance the last of which is implemented with 255 rollover (are 32bit values too much?). 
 
 ## How to handle power and status field in data page 25 (using JS)?
 
@@ -88,3 +92,6 @@ function decoupleStatus(powerMSB) {
 ```
 
 The function `decoupleStatus` shifts right 4 positions `0b0110000` to get the 4 bits of the flags in this case `0b0110`.
+
+### Proposal: 40 bits for Power, Cadence, Speed, Distance
+...
