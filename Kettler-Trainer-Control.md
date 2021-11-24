@@ -1,0 +1,5 @@
+# Kettler Trainer Control Spec
+
+-
+-
+-
