@@ -1,6 +1,6 @@
 This feature can be tested with the Chili Pepper workout which starts with a regular warmup in ERG mode and switches to Slope targets in the main interval section.
 
-Else it is non-standart extension of the .zwo format and is not supported by Zwift or at this point any workout editor. You can add Slope targets by editing the xml file of the workout. There are two options:
+You can add Slope targets by editing the xml file of the workout. There are two options:
 
 1. Adding `Slope` attribute to `<SteadyState/>` and `<FreeRide/>` or `OnSlope` and `OffSlope` attributes to `<IntervalsT/>`.
 2. Adding `Sim` attribute to `<FreeRide/>`.
