@@ -51,7 +51,7 @@ xf.dispatch('count-set', 8)  // db.count = 8, console.log will not execute
 ```
 
 
-## xf.create()
+## xf.create
 uses a simple proxy object with a set trap to intercept object property value changes.
 Every time the value at `db.count` is changed it will dispatch a custom event `'db:count'` with the new value.
 
