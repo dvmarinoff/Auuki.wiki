@@ -53,17 +53,17 @@ xf.dispatch('count-set', 8)  // db.count = 8, console.log will not execute
 
 ## xf.create()
 uses a simple proxy object with a set trap to intercept object property value changes.
-Every time the value at db.count is changed it will dispatch a custom event 'db:count' with the new value.
+Every time the value at `db.count` is changed it will dispatch a custom event `'db:count'` with the new value.
 
 ## xf.reg
 **xf.reg(event-name: String, handler: Function(global-state: {}, new-value: Any))**
 
-is used to register update handler for a particular property on the db object. It has access to the whole global state object. It's the proper place to make state changes.
+is used to register update handler for a particular property on the db object. It has access to the whole global state object. It's the proper place to make changes to state. Here you change `db.count` from one value to the next.
 
 ## xf.sub
 **xf.sub(event-name: String, handler: Function(updated-value: Any))**
 
-is used to subscribe for state changes. It has access only to the new value. Use this in places like the Views.
+is used to subscribe for state changes. It has access only to the new value. Use this in places like the Views. Subscribing to `'db:count'` will notify you for changes to `db.count`
 
 ## xf.dispatch
 **xf.dispatch(event-name: String, optional-new-value: Any)**
