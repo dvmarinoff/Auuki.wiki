@@ -2,8 +2,8 @@ This feature can be tested with the Chili Pepper workout which starts with a reg
 
 You can add Slope targets by editing the xml file of the workout. There are two options:
 
-1. Adding `Slope` attribute to `<SteadyState/>` and `<FreeRide/>` or `OnSlope` and `OffSlope` attributes to `<IntervalsT/>`.
-2. Adding `Sim` attribute to `<FreeRide/>`.
+1. Adding `Slope` attribute to `<SteadyState/>` and `<FreeRide/>` or.
+2. Adding `OnSlope` and `OffSlope` attributes to `<IntervalsT/>`
 
 Examples:
 
